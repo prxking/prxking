@@ -68,9 +68,9 @@ OpenCV • YOLOv8 • PaddleOCR • TensorFlow • PyTorch
 
 ---
 
-# 🚀 Featured Projects
+#  Featured Projects
 
-## 🚓 AI Powered Surveillance System
+##  AI Powered Surveillance System
 
 IEEE Published Research
 
@@ -88,7 +88,7 @@ Vehicle Recovery
 
 ---
 
-## 🚗 Stolen Vehicle Reporting Portal
+## Stolen Vehicle Reporting Portal
 
 Google Authentication
 
@@ -102,7 +102,7 @@ Vehicle Complaint Portal
 
 ---
 
-## 🌐 Portfolio Website
+## Portfolio Website
 
 Responsive Portfolio
 
@@ -127,34 +127,6 @@ Contact
 🐳 Docker
 
 ☁ Azure
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=prxking&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prxking&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prxking&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prxking&theme=tokyo-night&hide_border=true"/>
-
-</p>
 
 ---
 
